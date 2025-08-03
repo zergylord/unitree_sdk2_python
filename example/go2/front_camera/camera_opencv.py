@@ -1,3 +1,8 @@
+# fix_unitree.py
+import types, sys
+fake_b2 = types.ModuleType("unitree_sdk2py.b2")
+sys.modules["unitree_sdk2py.b2"] = fake_b2
+
 from unitree_sdk2py.core.channel import ChannelFactoryInitialize
 from unitree_sdk2py.go2.video.video_client import VideoClient
 import cv2
